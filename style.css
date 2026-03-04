@@ -1,0 +1,97 @@
+body { font-family: sans-serif; background-color: #fcfcfc; }
+
+/* Form Styles */
+.form-container {
+    width: 600px;
+    margin: 50px auto;
+    padding: 20px;
+}
+
+.title {
+    text-align: center;
+    border: 1px solid #ddd;
+    width: fit-content;
+    margin: 0 auto 20px;
+    padding: 5px 20px;
+    color: #555;
+}
+
+.row {
+    display: flex;
+    margin-bottom: 15px;
+    align-items: center;
+}
+
+.row label { width: 100px; font-size: 18px; color: #333; }
+
+input[type="text"], input[type="email"], input[type="password"], select {
+    flex: 1;
+    padding: 8px;
+    border: 1px solid #a52a2a;
+    border-radius: 5px;
+}
+
+.options { display: flex; gap: 15px; }
+
+.btns {
+    text-align: right;
+    margin-top: 20px;
+}
+
+button {
+    padding: 10px 25px;
+    border: none;
+    border-radius: 5px;
+    color: white;
+    cursor: pointer;
+    font-size: 16px;
+    margin-left: 10px;
+}
+
+.submit { background-color: #00b894; }
+.reset { background-color: #d63031; }
+
+.error-box {
+    background-color: #f8d7da;
+    color: #721c24;
+    padding: 10px;
+    margin-top: 20px;
+    border-radius: 5px;
+    display: none;
+}
+
+#errorList { list-style: none; display: grid; grid-template-columns: 1fr 1fr; gap: 5px; padding: 0; }
+#errorList li::before { content: "- "; }
+
+/* Traffic Light Styles */
+.traffic-container {
+    text-align: center;
+    width: 300px;
+    margin: 50px auto;
+}
+
+.lights {
+    display: flex;
+    justify-content: space-around;
+    margin-bottom: 20px;
+}
+
+.circle {
+    width: 60px;
+    height: 60px;
+    background-color: #ddd;
+    border-radius: 50%;
+}
+
+.status-text h3 {
+    font-size: 24px;
+    margin: 20px 0;
+}
+
+#msg { color: #555; }
+
+.controls button {
+    padding: 10px;
+    cursor: pointer;
+    margin: 5px;
+}

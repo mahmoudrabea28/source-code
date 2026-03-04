@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Validator Game</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+
+    
+
+    <!-- Form Validation -->
+    <div class="form-container">
+        <h1 class="title">Validator Game</h1>
+        <hr>
+
+        <form id="valForm">
+            <div class="row">
+                <label>Name</label>
+                <input type="text" id="name">
+            </div>
+
+            <div class="row">
+                <label>Email</label>
+                <input type="email" id="email">
+            </div>
+
+            <div class="row">
+                <label>Password</label>
+                <input type="password" id="pass">
+            </div>
+
+            <div class="row">
+                <label>Gender</label>
+                <div class="options">
+                    <input type="radio" name="gender" value="male"> male
+                    <input type="radio" name="gender" value="female"> female
+                </div>
+            </div>
+
+            <div class="row">
+                <label>Sports</label>
+                <div class="options">
+                    <input type="checkbox" name="sport" value="Tennis"> Tennis
+                    <input type="checkbox" name="sport" value="Running"> Running
+                    <input type="checkbox" name="sport" value="Football"> Football
+                </div>
+            </div>
+
+            <div class="row">
+                <label>Country</label>
+                <select id="country">
+                    <option value="">Select Country</option>
+                    <option value="Egypt">Egypt</option>
+                    <option value="USA">USA</option>
+                </select>
+            </div>
+
+            <div class="btns">
+                <button type="button" id="submitBtn" class="submit">submit</button>
+                <button type="reset" class="reset">reset</button>
+            </div>
+        </form>
+
+        <div id="errorBox" class="error-box">
+            <ul id="errorList"></ul>
+        </div>
+    </div>
+
+    <!-- Traffic Light Game -->
+    <div class="traffic-container">
+        <h2>2. Traffic Game</h2>
+        
+        <div class="lights">
+            <div class="circle" id="redLight"></div>
+            <div class="circle" id="yellowLight"></div>
+            <div class="circle" id="greenLight"></div>
+        </div>
+
+        <div class="status-text">
+            <h3 id="msg">Stop</h3>
+        </div>
+
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
